@@ -25,6 +25,8 @@ export const ja = {
   'footer.bugReportAriaLabel': 'バグ報告・要望（新しいタブで開く）',
   'footer.twitterAriaLabel': 'X (Twitter)（新しいタブで開く）',
   'footer.ariaLabel': 'サイトフッター',
+  'footer.disclaimer':
+    '本サイトは Riot Games の非公式ファン作品です。Riot Games が所有する素材を使って、Riot Games の「Legal Jibber Jabber」ポリシーに基づいて作られました。Riot Games は本プロジェクトを支持・後援していません。',
 
   // ---- UI: Player ----
   'player.defaultName': 'プレイヤー{{n}}',

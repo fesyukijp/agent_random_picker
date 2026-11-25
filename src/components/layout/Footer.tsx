@@ -12,6 +12,9 @@ export function Footer() {
       aria-label={t('footer.ariaLabel')}
       className="bg-bg-surface border-t border-border"
     >
+      <p className="max-w-7xl mx-auto px-4 pt-4 text-xs text-text-muted text-center sm:text-left">
+        {t('footer.disclaimer')}
+      </p>
       <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col items-center gap-2 sm:flex-row sm:justify-between">
         <span className="text-xs text-text-muted">
           {t('footer.copyright', { year: currentYear })}

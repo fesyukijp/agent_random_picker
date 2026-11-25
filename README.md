@@ -68,3 +68,7 @@ npm run format        # Prettier でフォーマット
 npm run format:check  # フォーマットチェック
 npm run typecheck     # TypeScript 型チェック
 ```
+
+## Disclaimer
+
+Agent Random Picker was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
