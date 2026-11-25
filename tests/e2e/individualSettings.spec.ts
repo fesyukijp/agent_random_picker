@@ -293,9 +293,9 @@ test.describe('Issue #13: 個別設定UI', () => {
     // ジェットをオフ
     await playerCard.getByTestId('agent-toggle-jett').click()
 
-    // バッジが表示される（28/29）
+    // バッジが表示される（29/30）
     const badge = playerCard.getByTestId('agent-settings-badge')
     await expect(badge).toBeVisible()
-    await expect(badge).toContainText('28/29')
+    await expect(badge).toContainText('29/30')
   })
 })

@@ -116,7 +116,7 @@ export function randomPick({
   // 計数DPのメモ化キャッシュ
   // COUNT_CAP: 精度の劣化が始まる前にキャップする上限（2^49 ≈ 5.6×10^14 < 1e15 < 2^53 の範囲で余裕を持たせた値）
   const COUNT_CAP = 1e15
-  // MAX_MEMO_SIZE: メモキャッシュの上限（5 プレイヤー × 29 エージェントの実用的な状態空間を十分カバー）
+  // MAX_MEMO_SIZE: メモキャッシュの上限（5 プレイヤー × 30 エージェントの実用的な状態空間を十分カバー）
   const MAX_MEMO_SIZE = 200_000
   const memo = new Map<string, number>()
 
@@ -288,7 +288,7 @@ export function randomPick({
     // 注: COUNT_CAP 適用により totalCount < Σcounts[j] となるケースでは、
     // ループ完了後も r > 0 が残り最後の候補がフォールバック選択される。
     // この偏りは COUNT_CAP（1e15）付近の超大規模状態空間でのみ発現し、
-    // 現実のゲームデータ（29エージェント × 5プレイヤー）では到達しない。
+    // 現実のゲームデータ（30エージェント × 5プレイヤー）では到達しない。
     let r = secureRandom() * totalCount
     let selectedAgent = validCandidates[validCandidates.length - 1]
     for (let j = 0; j < validCandidates.length; j++) {

@@ -36,6 +36,7 @@ const NAME_TO_ID = {
   Neon: 'neon',
   Iso: 'iso',
   Waylay: 'waylay',
+  Hush: 'hush',
   Sova: 'sova',
   Breach: 'breach',
   Skye: 'skye',

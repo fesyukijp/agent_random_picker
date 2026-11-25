@@ -22,7 +22,7 @@ const agent = (id: string, name: string, roleId: RoleId): Agent => ({
 })
 
 export const AGENTS: readonly Agent[] = [
-  // Duelists (8)
+  // Duelists (9)
   agent('jett', 'ジェット', 'duelist'),
   agent('phoenix', 'フェニックス', 'duelist'),
   agent('raze', 'レイズ', 'duelist'),
@@ -31,6 +31,7 @@ export const AGENTS: readonly Agent[] = [
   agent('neon', 'ネオン', 'duelist'),
   agent('iso', 'アイソ', 'duelist'),
   agent('waylay', 'ウェイレイ', 'duelist'),
+  agent('hush', 'ハッシュ', 'duelist'),
 
   // Initiators (7)
   agent('sova', 'ソーヴァ', 'initiator'),

@@ -131,6 +131,7 @@ export const en: Record<TranslationKey, string> = {
   'agentName.neon': 'Neon',
   'agentName.iso': 'Iso',
   'agentName.waylay': 'Waylay',
+  'agentName.hush': 'Hush',
   'agentName.sova': 'Sova',
   'agentName.breach': 'Breach',
   'agentName.skye': 'Skye',

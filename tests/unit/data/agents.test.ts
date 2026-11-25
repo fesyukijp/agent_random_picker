@@ -41,7 +41,7 @@ describe('Agent Master Data', () => {
 
   // UT-DATA-006: エージェント数の健全性チェック
   // ADR-013: BigInt 移行済みのためビット幅上限は存在しない。
-  // ここでは Valorant の実際のエージェント数（2026年時点で29体）を大幅に超えていないことを確認する。
+  // ここでは Valorant の実際のエージェント数（2026年時点で30体）を大幅に超えていないことを確認する。
   it('agent count is within reasonable range', () => {
     expect(AGENTS.length).toBeGreaterThanOrEqual(1)
     expect(AGENTS.length).toBeLessThanOrEqual(100)

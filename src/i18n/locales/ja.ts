@@ -131,6 +131,7 @@ export const ja = {
   'agentName.neon': 'ネオン',
   'agentName.iso': 'アイソ',
   'agentName.waylay': 'ウェイレイ',
+  'agentName.hush': 'ハッシュ',
   'agentName.sova': 'ソーヴァ',
   'agentName.breach': 'ブリーチ',
   'agentName.skye': 'スカイ',
