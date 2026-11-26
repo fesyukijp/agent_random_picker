@@ -26,6 +26,7 @@ export const en: Record<TranslationKey, string> = {
   'footer.twitter': 'X (Twitter)',
   'footer.bugReportAriaLabel': 'Bug reports & feedback (opens in new tab)',
   'footer.twitterAriaLabel': 'X (Twitter) (opens in new tab)',
+  'footer.githubAriaLabel': 'GitHub repository (opens in new tab)',
   'footer.ariaLabel': 'Site footer',
   'footer.disclaimer':
     'Agent Random Picker was created under Riot Games\' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.',

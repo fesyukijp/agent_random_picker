@@ -1,4 +1,5 @@
 import { useTranslation } from '../../i18n/useTranslation'
+import { GitHubIcon } from '../icons/GitHubIcon'
 
 // ページロード時（モジュール初期化時）に1回だけ評価される。
 // 同一タブを年をまたいで開き続けた場合は古い年が表示されるが、リロードで更新される。
@@ -21,7 +22,7 @@ export function Footer() {
         </span>
         <div className="flex items-center gap-4 text-xs text-text-muted">
           <a
-            href="https://github.com/fesyukijp/agent_random_picker/issues"
+            href="https://forms.gle/wMN5xPJVoUjnuo81A"
             target="_blank"
             rel="noopener noreferrer"
             aria-label={t('footer.bugReportAriaLabel')}
@@ -37,6 +38,15 @@ export function Footer() {
             className="hover:text-text-primary transition-colors"
           >
             {t('footer.twitter')}
+          </a>
+          <a
+            href="https://github.com/fesyukijp/agent_random_picker"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t('footer.githubAriaLabel')}
+            className="hover:text-text-primary transition-colors"
+          >
+            <GitHubIcon />
           </a>
         </div>
       </div>

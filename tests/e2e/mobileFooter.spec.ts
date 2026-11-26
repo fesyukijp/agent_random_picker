@@ -72,9 +72,21 @@ test.describe('Issue #1: モバイルでピックボタンがフッターを覆�
           'https://x.com/randompicker_vl',
         )
 
+        // バグ報告は Google フォーム、GitHub アイコンはリポジトリへ接続される
+        await expect(bugReportLink).toHaveAttribute(
+          'href',
+          'https://forms.gle/wMN5xPJVoUjnuo81A',
+        )
+        const githubLink = footer.getByRole('link', { name: /GitHub/ })
+        await expect(githubLink).toHaveAttribute(
+          'href',
+          'https://github.com/fesyukijp/agent_random_picker',
+        )
+
         // actionability チェック（visible + enabled + 他要素で覆われていない）
         await bugReportLink.click({ trial: true })
         await xLink.click({ trial: true })
+        await githubLink.click({ trial: true })
       })
 
       // E2E-MOBILE-FOOTER-003: セットアップモード・全体設定展開でスクロールが発生する状態
