@@ -47,4 +47,30 @@ describe('Footer links', () => {
       expect(gh?.querySelector('svg')?.getAttribute('aria-hidden')).toBe('true')
     },
   )
+
+  it.each([
+    [
+      'ja',
+      '本サイトはアクセス解析のために Google アナリティクスを使い、クッキーで利用状況を集めています。',
+      'https://policies.google.com/technologies/partner-sites?hl=ja',
+      'Google によるデータの使われ方（新しいタブで開く）',
+    ],
+    [
+      'en',
+      'This site uses Google Analytics, which uses cookies to collect usage data.',
+      'https://policies.google.com/technologies/partner-sites?hl=en',
+      'How Google uses data (opens in new tab)',
+    ],
+  ] as const)(
+    '%s: アクセス解析の一文と Google のポリシーへのリンクを新しいタブで開く',
+    (lang, notice, policyUrl, policyLabel) => {
+      const doc = renderFooter(lang)
+
+      const policy = doc.querySelector(`a[href="${policyUrl}"]`)
+      expect(policy?.closest('p')?.textContent).toContain(notice)
+      expect(policy?.getAttribute('target')).toBe('_blank')
+      expect(policy?.getAttribute('rel')).toBe('noopener noreferrer')
+      expect(policy?.getAttribute('aria-label')).toBe(policyLabel)
+    },
+  )
 })

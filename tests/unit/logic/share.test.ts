@@ -6,6 +6,10 @@ import {
   getXWeightedLength,
 } from '../../../src/logic/share'
 import type { Agent, PickResult } from '../../../src/logic/types'
+import type { TranslateFunction } from '../../../src/i18n/types'
+import { translate } from '../../../src/i18n/translate'
+import { ja } from '../../../src/i18n/locales/ja'
+import { en } from '../../../src/i18n/locales/en'
 import { makePlayer } from '../helpers/logicHelpers'
 
 const makeAgent = (id: string, name: string): Agent => ({
@@ -35,8 +39,27 @@ describe('buildXShareUrl', () => {
     expect(url).not.toBeNull()
     const decoded = decodeURIComponent(url!)
     expect(decoded).toContain('・プレイヤー1: ジェット')
-    expect(decoded).toContain('#VALORANT #ヴァロラント')
+    expect(decoded).toContain('#AgentRandomPicker')
   })
+
+  it.each([
+    ['ja', ja],
+    ['en', en],
+  ] as const)(
+    '%s: ハッシュタグは #AgentRandomPicker だけで、ゲーム名のタグは入らない',
+    (_lang, translations) => {
+      const t: TranslateFunction = (key, params) =>
+        translate(translations, key, params)
+      const players = [makePlayer('p1')]
+      const results = [makeResult('p1', makeAgent('jett', 'ジェット'))]
+
+      const url = buildXShareUrl(players, results, undefined, t)!
+      const text = new URLSearchParams(url.split('?')[1]).get('text') ?? ''
+      const tags = text.match(/#\S+/g)
+
+      expect(tags).toEqual(['#AgentRandomPicker'])
+    },
+  )
 
   it('カスタム名が設定されているとき、その名前を使う', () => {
     const players = [makePlayer('p1', { name: 'ゆーざー' })]

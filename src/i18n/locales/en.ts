@@ -30,6 +30,12 @@ export const en: Record<TranslationKey, string> = {
   'footer.ariaLabel': 'Site footer',
   'footer.disclaimer':
     'Agent Random Picker was created under Riot Games\' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.',
+  'footer.analytics':
+    'This site uses Google Analytics, which uses cookies to collect usage data.',
+  'footer.analyticsLink': 'How Google uses data',
+  'footer.analyticsLinkAriaLabel': 'How Google uses data (opens in new tab)',
+  'footer.analyticsUrl':
+    'https://policies.google.com/technologies/partner-sites?hl=en',
 
   // ---- UI: Player ----
   'player.defaultName': 'Player {{n}}',
@@ -81,7 +87,7 @@ export const en: Record<TranslationKey, string> = {
 
   // ---- X Share ----
   'share.header': "Today's VALORANT agents are decided! 🎲",
-  'share.hashtags': '#VALORANT',
+  'share.hashtags': '#AgentRandomPicker',
   'share.unknownAgent': '?',
   'share.xAriaLabel': 'Share results on X (opens in new tab)',
 

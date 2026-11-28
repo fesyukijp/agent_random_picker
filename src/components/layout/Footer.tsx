@@ -16,6 +16,18 @@ export function Footer() {
       <p className="max-w-7xl mx-auto px-4 pt-4 text-xs text-text-muted text-center sm:text-left">
         {t('footer.disclaimer')}
       </p>
+      <p className="max-w-7xl mx-auto px-4 pt-2 text-xs text-text-muted text-center sm:text-left">
+        {t('footer.analytics')}{' '}
+        <a
+          href={t('footer.analyticsUrl')}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={t('footer.analyticsLinkAriaLabel')}
+          className="underline hover:text-text-primary transition-colors"
+        >
+          {t('footer.analyticsLink')}
+        </a>
+      </p>
       <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col items-center gap-2 sm:flex-row sm:justify-between">
         <span className="text-xs text-text-muted">
           {t('footer.copyright', { year: currentYear })}

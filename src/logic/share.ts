@@ -132,7 +132,7 @@ export function buildXShareUrl(
   const header = t
     ? t('share.header')
     : '今日のVALORANTエージェントはこれで決まり！🎲'
-  const hashtags = t ? t('share.hashtags') : '#VALORANT #ヴァロラント'
+  const hashtags = t ? t('share.hashtags') : '#AgentRandomPicker'
   const fullText = [header, ...lines, '', hashtags].join('\n')
 
   const shareText = fitToWeightedBudget(fullText, textBudget)
